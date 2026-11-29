@@ -1,0 +1,8 @@
+PySide6-Essentials>=6.6
+psutil>=5.9
+winrt-runtime; sys_platform == "win32"
+winrt-Windows.Foundation; sys_platform == "win32"
+winrt-Windows.Foundation.Collections; sys_platform == "win32"
+winrt-Windows.Media.Control; sys_platform == "win32"
+winrt-Windows.Storage.Streams; sys_platform == "win32"
+pycaw; sys_platform == "win32"
